@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Huyền Học – Con Đường Tri Thức (Bản Chuyên Sâu)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,500;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="src/css/style.css" />
+  <link rel="stylesheet" href="src/css/layout.css" />
+  <link rel="stylesheet" href="src/css/lesson.css" />
+  <link rel="stylesheet" href="src/css/quiz.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#/" class="brand">
+        <span class="brand-symbol" aria-hidden="true">☯</span>
+        <div>
+          <div class="brand-title">Huyền Học</div>
+          <div class="brand-sub">Con Đường Tri Thức</div>
+        </div>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Mở menu">☰</button>
+      <nav class="main-nav" id="mainNav">
+        <a href="#/" data-route="home">Trang chủ</a>
+        <a href="#/parts" data-route="parts">Lộ trình 8 Phần</a>
+        <a href="#/practice" data-route="practice">Phòng Thực Hành</a>
+        <a href="#/glossary" data-route="glossary">Từ điển</a>
+        <a href="#/stats" data-route="stats">Thống kê</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" class="app-root"></main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>Huyền Học – Con Đường Tri Thức</strong> · Hệ thống tự học &amp; thực hành trực tuyến chuyên sâu về cổ học phương Đông.</p>
+      <p class="footer-note">Lưu ý học thuật: Nội dung trình bày hệ thống tri thức và phương pháp thực hành truyền thống. Tiến độ học tập được lưu cục bộ trên trình duyệt hiện tại (LocalStorage).</p>
+    </div>
+  </footer>
+
+  <script>
+    window.HUYEN_HOC_PARTS = [];
+    window.HUYEN_HOC_GLOSSARY = [];
+  </script>
+
+  <script src="src/data/part-01.js"></script>
+  <script src="src/data/part-02.js"></script>
+  <script src="src/data/part-03.js"></script>
+  <script src="src/data/part-04.js"></script>
+  <script src="src/data/part-05.js"></script>
+  <script src="src/data/part-06.js"></script>
+  <script src="src/data/part-07.js"></script>
+  <script src="src/data/part-08.js"></script>
+  <script src="src/data/glossary.js"></script>
+
+  <script src="src/js/storage.js"></script>
+  <script src="src/js/diagrams.js"></script>
+  <script src="src/js/quiz.js"></script>
+  <script src="src/js/practice.js"></script>
+  <script src="src/js/app.js"></script>
+</body>
+</html>
