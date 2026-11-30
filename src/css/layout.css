@@ -1,0 +1,57 @@
+.container { max-width: 1160px; margin: 0 auto; padding: 0 20px; }
+
+.site-header {
+  background: var(--bg-card);
+  border-bottom: 2px solid var(--accent-gold);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.header-inner { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+.brand { display: flex; align-items: center; gap: 12px; color: var(--text-main); text-decoration: none !important; }
+.brand-symbol { font-size: 2rem; color: var(--accent-red); line-height: 1; }
+.brand-title { font-family: var(--font-serif); font-weight: 700; font-size: 1.2rem; }
+.brand-sub { font-size: 0.76rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.06em; }
+
+.main-nav { display: flex; gap: 22px; }
+.main-nav a { color: var(--text-main); font-weight: 500; padding: 6px 2px; border-bottom: 2px solid transparent; }
+.main-nav a.active, .main-nav a:hover { color: var(--accent-red); border-bottom-color: var(--accent-red); text-decoration: none; }
+.menu-toggle { display: none; background: none; border: 1px solid var(--border-color); padding: 6px 12px; font-size: 1.2rem; border-radius: 4px; cursor: pointer; }
+
+.app-root { flex: 1; padding: 32px 0 60px; }
+
+.grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+
+.hero {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-top: 4px solid var(--accent-red);
+  border-radius: var(--radius);
+  padding: 36px;
+  margin-bottom: 32px;
+}
+.hero h1 { font-size: 2.05rem; margin: 10px 0 12px; }
+.hero p { color: var(--text-muted); max-width: 780px; margin-bottom: 18px; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+
+.site-footer {
+  background: var(--bg-card); border-top: 1px solid var(--border-color);
+  padding: 24px 0; text-align: center; font-size: 0.9rem; color: var(--text-muted);
+}
+.footer-note { font-size: 0.82rem; margin-top: 6px; }
+
+@media (max-width: 900px) {
+  .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+}
+@media (max-width: 760px) {
+  .menu-toggle { display: block; }
+  .main-nav {
+    display: none; position: absolute; top: 68px; left: 0; right: 0;
+    background: var(--bg-card); flex-direction: column; padding: 16px 20px;
+    border-bottom: 1px solid var(--border-color);
+  }
+  .main-nav.open { display: flex; }
+  .hero { padding: 24px; }
+}
